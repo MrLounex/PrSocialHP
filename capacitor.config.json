@@ -1,0 +1,8 @@
+{
+  "appId": "com.yansen.prsocialmobile",
+  "appName": "PR.SOCIAL Mobile",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
